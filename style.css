@@ -1,0 +1,209 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: segoe Ul,sans-serif;
+}
+body {
+    background-color: #f3f7fb;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    background-color: white;
+    box-shadow: sticky;
+    top:0;
+    z-index: 1000;
+}
+header {
+    
+    padding: 15px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+     top:0;
+     z-index: 1000;
+}
+.card{
+    background-color: white;
+    padding: 25px;
+    width: 250px;
+    border-radius: 15px;
+    box-shadow: 05px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.hero{
+    position: relative;                                  
+                                             
+   
+}
+.hero img {
+    width: 100%;
+    display: flex;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    flex-direction: column;
+    
+
+}
+
+
+.navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px;
+    background: rgba(0,0,0,0.3);
+    
+}
+.navbar a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+.hero-text {
+    position: absolute;
+    transform: translate(-50%,-50%);
+    color: white;
+    font-size: 20px;
+    left: 180px;
+    top: 220px;
+}
+.about-hero {
+    height: 100vh;
+    width: 100%;
+    background-image: url(https://media.istockphoto.com/id/1194315396/photo/dentist-holding-dental-medical-scan.jpg?s=170667a&w=0&k=20&c=iW8cMb57lLmTHehMr4dWWL7piwSuuShAAfDKe3tiW_M=);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center,
+}
+.services-box {
+    border-radius: 15px;
+    background: #ffffff;
+    overflow: hidden;
+    box-shadow: 05px 15px rgba(0,0,0,0.08);
+}
+
+.services-box h2{
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #2c3e50;
+}
+.services-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 25px;
+} 
+.services-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+.services-box img{
+    width: 100%;
+    height: 180px;
+    object-fit:cover;
+}
+h1 {
+    padding: 60px,20px;
+    text-align: center
+}
+   .home-hero {
+    height: 100vh;
+    background-image: url(https://www.shutterstock.com/image-photo/dentist-showing-correct-dental-hygiene-260nw-2033750228.jpg );
+    background-size: cover;
+    background-position: relative;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: rgba(0,0,0,0.5);
+    text-align: center;
+   }
+   .home-hero::before {
+    content: "";
+    
+    inset:0;
+    background: rgba(0,0,0,0.1);
+
+   }
+   .contact-page {
+    height:100vh;
+    width: 100%;
+    background-image: url(https://tse4.mm.bing.net/th/id/OIP.QhZgOFkfJXtLz_waG7DVqAHaHa?w=480&h=480&rs=1&pid=ImgDetMain&o=7&rm=3);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+   }
+   .cantact-content{
+    color: white;
+    text-align: center;
+    background: rgba(0,0,0,0.4);
+    padding: 20px;
+    border-radius: 10px;
+   }
+   .header-section h1 {
+    color: rgba(0,0,0,0.5);
+    font-size: 40px;
+    margin: 30px;
+    margin-bottom: 0;
+    padding: 0;
+   }
+   .thankyou-box {
+    background: rgba(255,255,255,0.9);
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0.10px,25px;
+   }
+   
+    
+
+
+
+   
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
